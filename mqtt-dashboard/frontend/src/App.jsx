@@ -54,7 +54,7 @@ function App() {
         }}
       >
         <h3 style={{ color: "white", marginBottom: "15px" }}>
-          DI2 Status Timeline
+          DI1 Status Timeline
         </h3>
 
         <GanttChart history={history} />

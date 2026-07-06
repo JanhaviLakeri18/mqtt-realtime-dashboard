@@ -7,7 +7,7 @@ function GanttChart({ history }) {
     .reverse() // Oldest -> Newest
     .map((item) => ({
       time: new Date(item.createdAt).toLocaleTimeString(),
-      state: item.di2,
+      state: item.di1,
     }));
 
   const option = {
